@@ -24,8 +24,8 @@ The quake2 client has its own python based light wallet, it generates a seed and
 
 ## How have you done it?
 
-We've gone into the Quake2 source code and inserted variables and commands to manage the nano_address details as well as a socket client using the inbuilt socket library which can then communicate with an adjacent python script - this allows the nano hashing etc... to be written in python. Its not particularly clean but it works well and gets the job done. An earlier version of the client integrated QR codes by hijacking the scoreboard but we've dropped this in favour of the light wallet.
+We've gone into the Quake2 source code and inserted variables and commands to manage the nano_address details as well as a socket client using the inbuilt socket library which can then communicate with an adjacent python script - this allows the nano hashing etc... to be written in python. It's not particularly clean but it works well and gets the job done. An earlier version of the client integrated QR codes by hijacking the scoreboard but we've dropped this in favour of the light wallet.
 
 ## How can I help?
 
-Just get involved, we need to test as much as we can, also if anyone is good at building windows binaries (with python integrated) then please get in touch on the Nano Center.
+https://discord.gg/cTFWcj3 in order to join the Discord discussion.
