@@ -1,8 +1,12 @@
-For the last 2 weeks we've been working on adding Nano to Quake2 - with a new version of the game client in place we are now keen to find some testers to help refine the installation process
+NanoQuake is an implementation of Yamagi Quake 2 with Nano based transactions and customisations built in.
 
 ## Why Quake2?
 
-Couple of reasons - its free to download, you can play multiplayer just with the demo content files, its open source with an up to date client (yquake2) and also is quite well documented, it runs on Windows, Linux and OS X and doesn't require too much power.
+* It's free to download
+* You can play multiplayer with the demo content files
+* Its open source with an up to date client (yquake2) and also is quite well documented
+* It runs on Windows, Linux and OS X
+* Doesn't require too much power
 
 ## How Does Nano Fit In?
 
