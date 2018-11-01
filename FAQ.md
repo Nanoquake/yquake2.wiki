@@ -1,1 +1,0 @@
-## FAQ Covering Install and Play Issues
