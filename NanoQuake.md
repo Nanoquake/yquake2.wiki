@@ -8,21 +8,23 @@ NanoQuake is an implementation of Yamagi Quake 2 with Nano based transactions an
 * It runs on Windows, Linux and OS X
 * Doesn't require too much power
 
-## How Does Nano Fit In?
-
-The server which hosts the game has its own Nano account and each player pays into this account (currently set to 0.1Nano buy in). For each kill you gain a reward of Nano and the winner takes the rest of the pot. The quake2 server therefore tracks this server account as well as does the payouts (it uses the dPoW system to provide the necessary PoW to make these payouts near instant). The quake2 client has its own python based light wallet, it generates a seed and an account which you top up with funds (say 0.5Nano), you can then use in game console commands to pay your buy in fee (pay_nano) and check your balance (nano_balance) - communication between the game and the wallet is via sockets (the wallet has a socket server). You don't need to pay to play in the games however you only get a payout if you've paid in.
-
 ## Why Nano?
 
-Nano is easy to use as its feeless and fast, ideal for in game payouts, also its surprisingly easy to integrate into a system. Also its awesome seeing your payouts as the kills go through as well as being able to check your nano balance in game.
+Nano is ideal as its feeless and fast, ideal for small in-game payouts. It's also surprisingly easy to integrate into a system. 
+
+## How Does Nano Fit In?
+
+The server which hosts the game has its own Nano account and each player pays into this account (currently set to a 0.1 Nano buy-in). For each kill you gain a reward of Nano and the winner takes the rest of the pot.
+
+The quake2 server therefore tracks this server account as well as does the payouts (it uses the dPoW system to provide the necessary PoW to make these payouts near instant).
+
+The quake2 client has its own python based light wallet, it generates a seed and an account which you top up with funds (say 0.5 Nano), you can then use in game console commands to pay your buy in fee (pay_nano) and check your balance (nano_balance) - communication between the game and the wallet is via sockets (the wallet has a socket server).
+
+**You don't need to pay to play in the games however you only get a payout if you've paid in.**
 
 ## How have you done it?
 
-We've gone into the Quake2 source code and inserted variables and commands to manage the nano_address details as well as a socket client using the inbuilt socket library which can then communicate with an adjacent python script - this allows the nano hashing etc to be written in python. Its not particularly clean but it works well and gets the job done. An earlier version of the client integrated QR codes by hijacking the scoreboard but we've dropped this in favour of the light wallet.
-
-## What still needs to be done?
-
-While the client and server are in a working position we still need to improve the installation process, ideally compile some binaries and then test the system like crazy. I would then be keen to do a proper launch with multiple servers and an invitation for everyone to come and play.
+We've gone into the Quake2 source code and inserted variables and commands to manage the nano_address details as well as a socket client using the inbuilt socket library which can then communicate with an adjacent python script - this allows the nano hashing etc... to be written in python. Its not particularly clean but it works well and gets the job done. An earlier version of the client integrated QR codes by hijacking the scoreboard but we've dropped this in favour of the light wallet.
 
 ## How can I help?
 
