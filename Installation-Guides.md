@@ -1,10 +1,11 @@
 # Client Source
 ## MacOS
 ### Dependencies
+
+Install Homebrew
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-
-Install of required components failed for me, so I downloaded Xcode from the app store.
-
+If installation of 'command line developer tools' fails, try again and download Xcode from the app store.
+Install Dependencies
 `brew install sdl2 openal-soft wget`
 
 ### Installation
