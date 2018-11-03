@@ -36,6 +36,7 @@ Install Dependencies
 * To start Nanoquake you can either 
   * use Windows Powershell and use the command `./python start.py`
   * create a shortcut to the Nanoquake python binary, then edit the the shortcut and change the _Target_ from `python.exe` to `python.exe start.py`
+* If you get `Couldn't load pics/colormap.pcx` when starting the game you haven't correctly installed pak0.pak from the demo file.
 
 ## Linux
 TBD
