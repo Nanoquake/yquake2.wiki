@@ -11,7 +11,7 @@ Are you sure you paid in? Press 'p' at the start of the game to pay 0.1 Nano int
 * To 'buy in' to the game you need to pay in 0.1Nano (current default)
 * Once you have paid in
   * Each kill will earn `(game_balance * 0.75) / (number_of_paid_in_players * frag_limit)` this is calculated to ensure that the fund will not run out
-  * The winner of the round will be paid the rest of the pot
+  * The winner of the round will be paid the rest of the fund.
   * Spectators can pay in additional funds to increase the payouts
 * The rules of the game are likely to change in the future as the game evolves.
 
