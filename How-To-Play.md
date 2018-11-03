@@ -16,5 +16,5 @@ To join the server
 * Go to Address Book and input the IP for the server(s) below. Note: You can not copy and paste this IP, you must manually input.
   * JayCox NanoQuake Server IP: 138.68.170.107
 
-* Once in the game you can check your wallet balance with the command `nano_balance` typed into the console (to pull down the console use the `~` key
-* To pay in to the game use the command `pay_nano`, this will automatically send 0.1Nano to the Server and will buy you into the round.
+* Once in the game you can check your wallet balance with the command `nano_balance` typed into the console (to pull down the console use the `~` key, you can also use the shortcut key `b`
+* To pay in to the game use the command `pay_nano`, this will automatically send 0.1Nano to the Server and will buy you into the round, you can also use the shortcut key `p`
