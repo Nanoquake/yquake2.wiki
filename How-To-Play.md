@@ -13,7 +13,7 @@ To join the server
 
 * Go to Multiplayer
 * Join Network Server
-* Go to Address Book and input the IP for the server(s) below. Note: You can not copy and paste this IP, you must manually input.
+* Go to Address Book and input the IP for the server(s) below. Note: You can not copy and paste this IP, you must manually input the IP address. - If you are using pak16.pak this is already entered in your address book.
   * JayCox NanoQuake Server IP: 138.68.170.107
 
 * Once in the game you can check your wallet balance with the command `nano_balance` typed into the console (to pull down the console use the `~` key, you can also use the shortcut key `b`
