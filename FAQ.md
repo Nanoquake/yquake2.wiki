@@ -1,3 +1,7 @@
+## I think I found a bug, can I check what Known Issues there are?
+
+Worth checking the Trello board - https://trello.com/b/IwJme9Ob/nanoquake
+
 ## The game starts with a black screen
 
 Move the game window to overcome this rendering issue. This issue is being looked into.
@@ -32,4 +36,3 @@ To join the server
 
 ### JayCoxx NanoQuake
 Server IP: 138.68.170.107
-
