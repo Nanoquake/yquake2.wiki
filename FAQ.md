@@ -17,7 +17,7 @@ Are you sure you paid in? Press 'p' at the start of the game to pay 0.1 Nano int
 
 ## Where is my seed?
 
-Your seed was displayed in the startup script when you first entered your password.
+Your seed was displayed in the startup script when you first entered your password. It is encrypted with your password in seed.txt file and can be viewed by selecting option 4 in the startup options.
 
 ## Where can I get help?
 
