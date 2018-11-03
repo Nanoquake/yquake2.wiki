@@ -12,7 +12,7 @@ https://download.developer.apple.com/Developer_Tools/Command_Line_Tools_macOS_10
 
 Install Dependencies
 
-`brew install sdl2 openal-soft wget`
+`brew install sdl2 openal-soft wget python`
 
 ### Installation
 `git clone https://github.com/Nanoquake/yquake2`
