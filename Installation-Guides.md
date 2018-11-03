@@ -6,7 +6,9 @@ Install Homebrew
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-If installation of 'command line developer tools' fails, try again and download Xcode from the app store.
+If installation of 'command line developer tools' fails, try downloading this separately from Apple. Mojave link below:
+
+https://download.developer.apple.com/Developer_Tools/Command_Line_Tools_macOS_10.14_for_Xcode_10.1/Command_Line_Tools_macOS_10.14_for_Xcode_10.1.dmg
 
 Install Dependencies
 
