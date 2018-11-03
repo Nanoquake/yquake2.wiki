@@ -1,3 +1,7 @@
+## How do I message in game?
+
+By default hit 't' to broadcast a message
+
 ## I think I found a bug, can I check what Known Issues there are?
 
 Worth checking the Trello board - https://trello.com/b/IwJme9Ob/nanoquake
