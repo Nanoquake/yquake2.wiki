@@ -19,7 +19,7 @@ Install Dependencies
 
 `cd yquake2`
 
-`sh install.sh`
+`sh OSX_install.sh`
 
 `python3 start.py`
 
