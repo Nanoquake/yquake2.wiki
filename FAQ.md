@@ -4,7 +4,7 @@ By default hit 't' to broadcast a message
 
 ## I think I found a bug, can I check what Known Issues there are?
 
-Worth checking the Trello board - https://trello.com/b/IwJme9Ob/nanoquake
+Worth checking the Trello board - https://trello.com/b/IwJme9Ob/nanoquake . Otherwise please open an Issue on the Nanoquake GitHub.
 
 ## The game starts with a black screen
 
