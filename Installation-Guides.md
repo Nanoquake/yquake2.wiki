@@ -29,7 +29,7 @@ Install Dependencies
 * Microsoft Visual C++ redistributable (if don’t have previously)
 
 ### Installation
-* Get the Nanoquake Windows 7z file ([Google Drive](https://drive.google.com/file/d/1DTjI-TeMKAsk3ifs-X8yLLP3lFll2uGl/view?usp=sharing), [GitHub](https://github.com/Nanoquake/yquake2/releases/tag/NQV1.0))
+* Get the Nanoquake Windows 7z file ([GitHub](https://github.com/Nanoquake/yquake2/releases/tag/NQV1.1))
 * Unzip file - this contains the Nanoquake2 binary, the associated python wallet and also a whole embedded python environment.
 * Download the quake2 demo file - _we are unable to include it due to its licence_. - [q2-314-demo-x86.exe](https://deponie.yamagi.org/quake2/idstuff/q2-314-demo-x86.exe)
 * Run `q2-314-demo-x86.exe` to unzip the files, in `Install/Data/baseq2/` copy the `pak0.pak` and `players` files from the demo folder into the `baseq2/` folder in Nanoquake (there should already be `pak16.pak` in the folder).
