@@ -6,6 +6,12 @@ By default hit 't' to broadcast a message
 
 Worth checking the Trello board - https://trello.com/b/IwJme9Ob/nanoquake . Otherwise please open an Issue on the Nanoquake GitHub.
 
+## Enemies are yellow boxes!
+
+![](https://cdn.discordapp.com/attachments/493456527093399554/511184579957227521/unknown.png)
+
+Ensure you have installed the players folder correctly in the installation guide.
+
 ## The game starts with a black screen
 
 Move the game window to overcome this rendering issue. This issue is being looked into.
