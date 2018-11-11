@@ -14,7 +14,7 @@ Nano is ideal as its feeless and fast, ideal for small in-game payouts. It's als
 
 ## How Does Nano Fit In?
 
-The server which hosts the game has its own Nano account and each player pays into this account (currently set to a 0.1 Nano buy-in). For each kill you gain a reward of Nano and the winner takes the rest of the pot.
+The server which hosts the game has its own Nano account and each player pays into this account (currently set to a 0.1 Nano buy-in). For each kill you gain a reward of Nano and at the end of the round 3rd place gets 10%, 2nd place gets 30% and 1st place gets the rest.
 
 The quake2 server therefore tracks this server account as well as does the payouts (it uses the dPoW system to provide the necessary PoW to make these payouts near instant).
 
