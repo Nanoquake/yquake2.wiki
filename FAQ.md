@@ -35,6 +35,10 @@ Your seed was displayed in the startup script when you first entered your passwo
 
 As we build NanoQuake and people get to play the game there is a risk that there will be cheating, we plan to explore anti-cheat software - would be grateful for advice - jump on our discord.
 
+## All the players are boxes!
+
+You've forgotten to copy over the players folder from the demo/full game, needs to go in `baseq2`
+
 ## Where can I get help?
 
 Try the Nano Centre Discord channel - https://discord.gg/cTFWcj3
