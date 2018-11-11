@@ -8,6 +8,7 @@ Worth checking the Trello board - https://trello.com/b/IwJme9Ob/nanoquake . Othe
 
 ## Enemies are yellow boxes!
 
+You've forgotten to copy over the players folder from the demo/full game, needs to go in `baseq2`
 ![](https://cdn.discordapp.com/attachments/493456527093399554/511184579957227521/unknown.png)
 
 Ensure you have installed the players folder correctly in the installation guide.
@@ -40,10 +41,6 @@ Your seed was displayed in the startup script when you first entered your passwo
 ## What about cheating?
 
 As we build NanoQuake and people get to play the game there is a risk that there will be cheating, we plan to explore anti-cheat software - would be grateful for advice - jump on our discord.
-
-## All the players are boxes!
-
-You've forgotten to copy over the players folder from the demo/full game, needs to go in `baseq2`
 
 ## Where can I get help?
 
