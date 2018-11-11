@@ -31,6 +31,10 @@ Are you sure you paid in? Press 'p' at the start of the game to pay 0.1 Nano int
 
 Your seed was displayed in the startup script when you first entered your password. It is encrypted with your password in seed.txt file and can be viewed by selecting option 4 in the startup options.
 
+## What about cheating?
+
+As we build NanoQuake and people get to play the game there is a risk that there will be cheating, we plan to explore anti-cheat software - would be grateful for advice - jump on our discord.
+
 ## Where can I get help?
 
 Try the Nano Centre Discord channel - https://discord.gg/cTFWcj3
