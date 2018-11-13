@@ -13,6 +13,13 @@ You've forgotten to copy over the players folder from the demo/full game, needs 
 
 Ensure you have installed the players folder correctly in the installation guide.
 
+## I have a missing map
+
+maps can be found online e.g. http://www.andrewbullock.net/quake2/q2files/tourney/maps/
+
+put maps into the below directory:
+release/base2q/maps
+
 ## The game starts with a black screen
 
 Move the game window to overcome this rendering issue. This issue is being looked into.
