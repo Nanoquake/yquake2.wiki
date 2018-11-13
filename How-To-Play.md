@@ -8,6 +8,10 @@
 * You can withdraw your Nano from the wallet using the `Withdraw Funds` option
 * To play select option 1 `Start the Game`, this will start the Game and have the wallet in the background.
 
+![](https://i.imgur.com/uy0Ruvg.png)
+
+Choose your name and press Esc
+
 ## How To Play NanoQuake
 To join the server
 
