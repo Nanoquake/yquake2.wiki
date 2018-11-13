@@ -38,7 +38,7 @@ Install Dependencies
   * create a shortcut to the Nanoquake python binary, then edit the the shortcut and change the _Target_ from `python.exe` to `python.exe start.py`
 * If you get `Couldn't load pics/colormap.pcx` when starting the game you haven't correctly installed pak0.pak from the demo file.
 
-###Upgrading existing build
+### Upgrading existing build
 1. Back up your seed.txt file from existing build to a different location.  
 2. Grab the new build from GitHub and unzip it.  
 3. Select all files in the new build's folder then drag over to your existing folder and select Replace the files in the destination when prompted.    
