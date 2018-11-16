@@ -33,9 +33,8 @@ Install Dependencies
 * Unzip file - this contains the Nanoquake2 binary, the associated python wallet and also a whole embedded python environment.
 * Download the quake2 demo file - _we are unable to include it due to its licence_. - [q2-314-demo-x86.exe](https://deponie.yamagi.org/quake2/idstuff/q2-314-demo-x86.exe)
 * Run `q2-314-demo-x86.exe` to unzip the files, in `Install/Data/baseq2/` copy the `pak0.pak` and `players` files from the demo folder into the `baseq2/` folder in Nanoquake (there should already be `pak16.pak` in the folder).
-* To start Nanoquake you can either 
-  * use Windows Powershell and use the command `./python start.py`
-  * create a shortcut to the Nanoquake python binary, then edit the the shortcut and change the _Target_ from `python.exe` to `python.exe start.py`
+* To start Nanoquake
+  * create a shortcut to the Nanoquake python.exe, then edit the the shortcut and change the _Target_ from `python.exe` to `python.exe start.py`
 * If you get `Couldn't load pics/colormap.pcx` when starting the game you haven't correctly installed pak0.pak from the demo file.
 
 ### Upgrading existing build
