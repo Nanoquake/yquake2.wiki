@@ -1,3 +1,9 @@
+## I didn't get a payout or didn't get paid the right amount
+
+Are you sure you paid in or did you pay in late? Press 'p' at the start of the game to pay 0.1 Nano into the game account and ensure your player is named as registered on the console.
+
+Your kill counts are tracked during the period you paid in for and are tracked separately from the main in game leaderboard i.e. you could be top of the leaderboard, but if you didn't pay in at the start of the game your kill counts wont all be tracked.
+
 ## How do I message in game?
 
 By default hit 't' to broadcast a message
@@ -23,10 +29,6 @@ release/base2q/maps
 ## The game starts with a black screen
 
 Move the game window to overcome this rendering issue. This issue is being looked into.
-
-## I didn't get a payout
-
-Are you sure you paid in? Press 'p' at the start of the game to pay 0.1 Nano into the game account and ensure your player is named as registered on the console.
 
 ## What are the game rules?
 
