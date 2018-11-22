@@ -24,6 +24,8 @@ Install Dependencies
 `python3 start.py`
 
 ## Windows
+### Setup Video
+https://youtu.be/mQml6Jvu8d4
 ### Requirements
 * 64bit Windows
 * Microsoft Visual C++ redistributable (if don’t have previously)
