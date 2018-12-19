@@ -46,11 +46,15 @@ Move the game window to overcome this rendering issue. This issue is being looke
 
 ## Where is my seed?
 
-Your seed was displayed in the startup script when you first entered your password. It is encrypted with your password in seedAES.txt file and can be viewed by selecting option 4 in the startup options.
+Your seed was displayed in the startup script when you first entered your password. It is encrypted with your password in seedAES.txt file which is stored in `.nanoquake` on Linux/OSX and `AppData/Local/NanoQuake` on Windows.
 
 ## What about cheating?
 
 As we build NanoQuake and people get to play the game there is a risk that there will be cheating, we plan to explore anti-cheat software - would be grateful for advice - jump on our discord.
+
+## Can I earn Nano playing Quake?
+
+Sort of, we have added a small faucet which pays out players 0.01 Nano per game if they participate, this is to encourage people to play. The faucet is funded by supporters of the NanoQuake project so may run out at some point. Currently it pays out per player if they score 3 or more frags however these rules may change to avoid people abusing the faucet.
 
 ## Where can I get help?
 
