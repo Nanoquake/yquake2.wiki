@@ -41,11 +41,12 @@ Move the game window to overcome this rendering issue. This issue is being looke
     * 1st place gets the rest
     * (If there is no 3rd place then 2nd place still gets 30% and 1st place gets the rest).
   * Spectators can pay in additional funds to increase the payouts
+* *New* There is a mini faucet built into the main servers now, each player receives 0.01 Nano if they have 3 or more frags.
 * The rules of the game are likely to change in the future as the game evolves.
 
 ## Where is my seed?
 
-Your seed was displayed in the startup script when you first entered your password. It is encrypted with your password in seed.txt file and can be viewed by selecting option 4 in the startup options.
+Your seed was displayed in the startup script when you first entered your password. It is encrypted with your password in seedAES.txt file and can be viewed by selecting option 4 in the startup options.
 
 ## What about cheating?
 
@@ -62,5 +63,11 @@ To join the server
 1. Join Network Server
 1. Go to Address Book and input the IP for the server(s) below. Note: You can not copy and paste this IP, you must manually input.
 
-### JayCoxx NanoQuake
+### JayCoxx UK/Europe NanoQuake
 Server IP: 138.68.170.107
+
+### JayCoxx Singapore NanoQuake
+Server IP: 206.189.159.103
+
+### Mitch USA NanoQuake
+Server IP: 159.65.228.200
