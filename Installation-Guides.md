@@ -1,6 +1,6 @@
 # Client Build
 
-* Download the correct build zip for your OS (macOS/OSX or Windows)
+* Download the [latest](https://github.com/Nanoquake/yquake2/releases) build zip for your OS (macOS/OSX or Windows)
 * Unzip it
 * Open the `NanoQuake` binary
 * Download the demo and maps using the automated script
