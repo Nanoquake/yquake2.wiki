@@ -36,4 +36,11 @@ Install Dependencies
 2. Grab the new build from GitHub and unzip it.    
 
 ## Linux
-TBD
+### Installation
+`git clone https://github.com/Nanoquake/yquake2`
+
+`cd yquake2`
+
+`sh Ubuntu_install.sh`
+
+`python3 start.py`
