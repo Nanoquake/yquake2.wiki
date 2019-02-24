@@ -25,3 +25,6 @@ rai_node_address = 'http://%s:%s' % ("127.0.0.1", "7076")
   * `screen -S worker` and in the yquake-server directory run `rq worker`
   * `screen -S socket` run `python3 socket_tornado.py --dpow <Your dPoW key>`
   * `screen -S quake run `sh run.sh` 
+
+
+Setting up redis https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-redis-on-ubuntu-18-04
