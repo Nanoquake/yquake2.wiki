@@ -28,3 +28,5 @@ rai_node_address = 'http://%s:%s' % ("127.0.0.1", "7076")
 
 
 Setting up redis https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-redis-on-ubuntu-18-04
+
+https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-18-04
