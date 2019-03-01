@@ -21,14 +21,14 @@ Ensure you have installed the players folder correctly in the installation guide
 
 ## I have a missing map
 
-maps can be found online e.g. http://www.andrewbullock.net/quake2/q2files/tourney/maps/
+Maps can be found online e.g. http://www.andrewbullock.net/quake2/q2files/tourney/maps/
 
-put maps into the below directory:
+Put maps into the below directory:
 release/base2q/maps
 
-## The game starts with a black screen
+## Framerate is not 60fps
 
-Move the game window to overcome this rendering issue. This issue is being looked into.
+See [https://github.com/yquake2/yquake2/issues/371](https://github.com/yquake2/yquake2/issues/371) how to change if needed. This issue is being looked into.
 
 ## What are the game rules?
 
