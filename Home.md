@@ -22,6 +22,8 @@ The quake2 client has its own python based light wallet, it generates a seed and
 
 **You don't need to pay to play in the games however you only get a payout if you've paid in.**
 
+_New_ - There is a mini faucet built into the main servers now, each player receives 0.01 Nano if they have 3 or more frags. 
+
 ## How have you done it?
 
 We've gone into the Quake2 source code and inserted variables and commands to manage the nano_address details as well as a socket client using the inbuilt socket library which can then communicate with an adjacent python script - this allows the nano hashing etc... to be written in python. It's not particularly clean but it works well and gets the job done. An earlier version of the client integrated QR codes by hijacking the scoreboard but we've dropped this in favour of the light wallet.
